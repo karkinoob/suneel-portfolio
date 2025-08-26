@@ -1,0 +1,240 @@
+* {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: content-box;
+}
+.my-input{
+            width: 50%;
+            padding: 12px 15px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+            text-align: center;
+}
+.text-center{
+    text-align: center;
+    padding: 160px 20px;
+}
+
+.my-inputt{
+            width: 50%;
+            padding: 12px 15px;
+            margin-bottom: 15px;
+            font-size: 16px;
+            text-align: center;
+}
+form{
+            text-align: center;
+}
+
+.my-btn{
+    width: 50%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+}
+h2{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+    font-weight: 600;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.my-btn:hover {
+    background-color: #0056b3;
+}
+
+/*  */
+body {
+    margin: 0;
+    font-family: 'Trebuchet MS', sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+header {
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo img {
+    height: 50px;
+    width: auto;
+    border-radius: 8px;
+    /* rgba:(255, 99, 71, 0); */
+}
+
+.nav-items ul,
+.social-links ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-items li,
+.social-links li {
+    cursor: pointer;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-items li:hover,
+.social-links li:hover {
+    color: #007bff;
+}
+
+.nav-items {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.social-links li {
+    font-size: 18px;
+}
+
+/* admin/dashboard */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    padding: 20px;
+}
+
+h2 {
+    color: #333;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.table th, .table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+.btn-admin {
+    /* display: inline-block; */
+    padding: 8px 12px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn-edit {
+    padding: 5px 10px;
+    background-color: orange;
+    color: white;
+    margin-right: 5px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-right: 20px;
+}
+
+.btn-delete {
+    padding: 5px 10px;
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-right: 20px;
+}
+.btn-logout {
+    /* display: inline-block; */
+    padding: 5px 10px;
+    background-color: #0056b3;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-right: 20px;
+}
+.btn-delete:hover {
+    background-color: #e60000;
+}
+.btn-delete:hover {
+    background-color: #e60000;
+}
+.btn-edit:hover {
+    background-color: #e68a00;
+}
+
+/* portfolio css */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background-color: #007BFF;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .home-section {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    .home-section h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .home-section p {
+      font-size: 1.2rem;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 25px;
+      background-color: #007BFF;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    .btn:hover {
+      background-color: #0056b3;
+    }

@@ -1,0 +1,78 @@
+<?php
+defined('BASEPATH') OR exit('No direct script access allowed');
+class Admin extends CI_Controller
+{
+    public function __construct()
+    {
+        parent::__construct();
+        $this->load->model('Project_model');
+        $this->load->library('session');
+    }
+    public function login () {
+        $username = $this->input->post('username');
+        $password = $this->input->post('password');
+
+        if($username === 'admin' && $password === 'admin123') {
+            $this->session->set_userdata('admin_logged_in', true);
+        }
+        else {
+            $this->session->set_flashdata('error', 'Invalid username & password');
+            redirect(admin/login);
+        }
+
+    }
+    public function dashboard()
+    {
+        $data['title'] = 'Admin DashBoard';
+        $data['projects'] = $this->Project_model->get_all_projects();
+        $this->load->view('admin/dashboard', $data);
+    }
+
+    public function add()
+    { // add view render 
+        $this->load->view('templates/header', []);
+
+        $this->load->view('admin/add', []);
+        $this->load->view('templates/footer',);
+    }
+
+    public function storeProject()
+    {
+        //validation
+        $data['title'] = 'Add Project';
+        $project = [
+            'title' => $this->input->post('title'),
+            'description'  => $this->input->post('description'),
+            'link' => $this->input->post('link'),
+            // 'image' => $_FILES['image'] ['name']
+            'image' => ""
+        ];
+        // move_uploaded_file($_FILES['image']['tmp_name'], 'uploads/' . $_FILES['image']['name']);
+
+        $this->Project_model->add_project($project);
+        redirect('admin/add');
+    }
+    public function edit($id)
+    {
+        $data['title'] = 'Edit Project';
+        if ($_POST) {
+            $updated = [
+                'title' => $this->input->post('title'),
+                'description' => $this->input->post('description'),
+                'link' => $this->input->post('link')
+            ];
+            if (!empty($_FILES['image']['name'])) {
+                $updated['image'] = $_FILES['image']['name'];
+                move_uploaded_file($_FILES['image']['tmp_name'], 'uploads/' . $_FILES['image']['name']);
+            }
+            $this->Project_model->update_project($id, $updated);
+            redirect('admin/dashboard');
+        }
+        $this->load->view('admin/edit', $data);
+    }
+    public function delete($id)
+    {
+        $this->Project_model->delete_project($id);
+        redirect('admin/dashboard');
+    }
+}

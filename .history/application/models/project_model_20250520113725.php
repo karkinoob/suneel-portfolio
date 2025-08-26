@@ -1,0 +1,19 @@
+<?php
+class Project_model extends CI_Model
+{
+    public function __construct()
+    {
+        parent:: __construct();
+    }
+    public function get_all_projects() 
+    {
+        $this->db->orderby('created_at','desc');
+        $query = $this->db->get('projects');
+        retutn $query->result();
+    }
+    public function get_project($id) 
+    {
+        $this->db->where('id', $id);
+        $query = $this->db->get
+    }
+}

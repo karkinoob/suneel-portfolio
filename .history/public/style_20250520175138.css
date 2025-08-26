@@ -1,0 +1,28 @@
+* {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: content-box;
+}
+
+body {
+    overflow: hidden;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background: #efefef;
+}
+
+.my-input{
+    width: auto;
+}
+
+.my-btn{
+    background: #3903fd;
+    text
+}

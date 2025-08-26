@@ -1,0 +1,47 @@
+<?php
+class Admin extends CI_Controller
+{
+    public function __construct()
+    {
+        parent::__construct();
+        $this->load->model('project_model');
+        $this->load->helper('url');
+    }
+
+    public function index()
+    {
+        $data['projects'] = $this->project_model->get_all_projects();
+        $data['title'] = 'Admin Dashboard';
+        $this->load->view('admin/index', $data);
+    }
+    public function create()
+    {
+        $this->load->view('admin/create');
+    }
+    public function store()
+    {
+        $data = array(
+            'title' => $this->input->post('title'),
+            'description' => $this->input->post('description'),
+            'category' => $this->input->post('category'),
+            'date' => $this->input->post('date'),
+            'status' => $this->input->post('status'),
+            'user_id' => $this->session->userdata('user_id')
+        );
+
+        if ($this->project_model->create_project($data)) {
+            redirect('admin');
+        } else {
+            show_error('Error creating project');
+        }
+    }
+    public function edit($id)
+    {
+        $data['project'] = $this->project_model->get_project($id);
+        if (empty($data['project'])) {
+            show_404();
+        }
+        $this->load->view('admin/edit', $data);
+    }
+    
+}
