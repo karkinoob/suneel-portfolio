@@ -1,5 +1,8 @@
+# OS files
 .DS_Store
+Thumbs.db
 
+# Logs & cache
 application/cache/*
 !application/cache/index.html
 !application/cache/.htaccess
@@ -7,5 +10,25 @@ application/cache/*
 application/logs/*
 !application/logs/index.html
 !application/logs/.htaccess
+
+# Ignore system core (IMPORTANT)
+system/
+
+# Uploads (optional if user files)
+uploads/
+
+# Environment / config (if any sensitive)
+.env
+
+# History
 .history/*
 !/.history/.gitignore
+
+# Zip files
+*.zip
+
+# Node (if you ever add frontend tools)
+node_modules/
+
+# Composer (if used)
+vendor/

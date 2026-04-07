@@ -683,7 +683,7 @@
         <h1 class="hero-name">Suneel Karki</h1>
         <p class="hero-title">Web Developer | PHP Enthusiast | Learner</p>
         <p class="hero-description">
-          Passionate full-stack developer specializing in PHP, MySQL, and modern web technologies.
+          Passionate junior developer specializing in PHP, MySQL, JavaScript, Symfony and modern web technologies.
           I create dynamic, responsive websites that solve real-world problems and deliver exceptional user experiences.
         </p>
         <div class="hero-buttons">
